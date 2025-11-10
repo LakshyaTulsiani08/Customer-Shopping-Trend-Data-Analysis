@@ -1,92 +1,94 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
+# 🛍️ Customer Shopping Trend Data Analysis
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+## 📖 Overview  
+This project explores and analyzes customer shopping behavior to uncover actionable insights related to **spending patterns, product preferences, discount utilization, and subscription trends**.  
+It integrates **SQL-based analytics**, **Power BI visualization**, and **Python (Jupyter Notebook)**-based data exploration to deliver a complete business intelligence solution.
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
+---
 
+## 🎯 Objectives  
+The project aims to:
+- Analyze **revenue distribution across genders and age groups**
+- Examine **the impact of discounts and subscriptions** on customer spending
+- Identify **top-performing products and categories**
+- Segment customers by **purchase frequency and loyalty**
+- Present findings visually using **Power BI dashboards**
 
-## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+---
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+## 🧩 Project Structure  
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+| File | Description |
+|------|--------------|
+| `Customer Behaviour.ipynb` | Jupyter Notebook for data preprocessing, cleaning, and analysis |
+| `customer_behavior_sql_queries.sql` | SQL queries addressing key analytical business questions |
+| `Customer_Behaviour_Dashboard.pbix` | Power BI dashboard displaying visual insights and KPIs |
+| `customer_shopping_behavior.csv` | Primary dataset containing customer transaction details |
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+---
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+## 🗂️ Dataset Description  
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
+| Column Name | Description |
+|--------------|-------------|
+| `Customer_ID` | Unique identifier for each customer |
+| `Gender` | Gender of the customer (Male/Female) |
+| `Age_Group` | Age group of the customer (e.g., 18–25, 26–35) |
+| `Item_Purchased` | Product purchased by the customer |
+| `Category` | Product category (e.g., Electronics, Fashion) |
+| `Purchase_Amount` | Amount spent by the customer |
+| `Discount_Applied` | Whether a discount was applied (Yes/No) |
+| `Review_Rating` | Product review rating (1–5 scale) |
+| `Shipping_Type` | Delivery option selected (Standard/Express) |
+| `Subscription_Status` | Whether the customer has an active subscription (Yes/No) |
+| `Previous_Purchases` | Number of prior purchases made by the customer |
 
-## 🛠️ How to Use This Project
+---
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+## 🧮 Analytical Highlights  
 
-    This file contains:
+1. **Revenue by Gender** – Comparison of total revenue from male vs. female customers  
+2. **Discount Impact** – Identify customers who availed discounts but still spent above average  
+3. **Top Products by Rating** – Highlight products with the highest average review scores  
+4. **Shipping Type Analysis** – Compare average spend between Standard and Express shipping  
+5. **Subscriber Insights** – Analyze spending behavior of subscribers vs. non-subscribers  
+6. **Discounted Product Trends** – Identify items with the highest discount purchase percentage  
+7. **Customer Segmentation** – Categorize customers as *New*, *Returning*, or *Loyal*  
+8. **Top Products per Category** – Determine the top 3 most purchased products within each category  
+9. **Repeat Buyer Analysis** – Study the correlation between repeat purchases and subscription likelihood  
+10. **Revenue by Age Group** – Examine contribution of each age group to total revenue  
 
-      - Data Import
+---
 
-      - Data exploration
+## 📊 Power BI Dashboard  
+The **Customer Behaviour Dashboard** provides dynamic visual insights, including:
+- Gender-based revenue breakdown  
+- Revenue and purchase trends by category and age group  
+- Comparison of discounted vs. non-discounted sales  
+- Subscription-based revenue analysis  
+- Top-rated and most-purchased products  
+- Customer loyalty segmentation  
 
-      - Data cleaning
+---
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+## 🧠 Key Insights  
 
-      - Create a database in SQL
+- **Female customers** generate slightly higher total revenue, primarily in fashion categories.  
+- **Subscribers** spend approximately **20% more on average** than non-subscribers.  
+- **Express shipping** correlates with higher average purchase values.  
+- **Discounts** increase purchase volume but slightly reduce per-order profitability.  
+- **Returning customers** represent the majority, showing consistent engagement and loyalty.  
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+---
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+## ⚙️ Tech Stack  
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+- **Languages:** Python, SQL  
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
+- **Visualization Tool:** Power BI  
+- **Database:** MySQL / PostgreSQL  
+- **Development Environment:** Jupyter Notebook  
 
-
-## 📜 License
-
-MIT — feel free to fork, star, and use in your portfolio.
-
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
-
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
-
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
-
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
-
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
-
-
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+---
+# Lakshya Tulsiani
+## http://linkedin.com/in/lakshya-tulsiani-a80536275
